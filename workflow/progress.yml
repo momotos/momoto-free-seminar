@@ -1,0 +1,17 @@
+project: momoto-free-seminar
+tasks:
+  - name: 制作環境の準備
+    status: completed
+  - name: 要件整理
+    status: pending
+  - name: コンテンツ設計
+    status: pending
+  - name: デザイン
+    status: pending
+  - name: LP実装
+    status: pending
+  - name: QA
+    status: pending
+  - name: 公開
+    status: pending
+
